@@ -160,24 +160,61 @@ struct SettingsView: View {
     }
 
     private var statusContent: some View {
-        HStack {
-            VStack(alignment: .leading, spacing: 4) {
-                Text(L10n.t("battery.current"))
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                Text(monitor.snapshot.isPresent ? "\(monitor.snapshot.levelPercent)%" : "—")
-                    .font(.system(size: 34, weight: .semibold, design: .rounded))
-                    .monospacedDigit()
+        VStack(alignment: .leading, spacing: 10) {
+            HStack {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(L10n.t("battery.current"))
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    Text(monitor.snapshot.isPresent ? "\(monitor.snapshot.levelPercent)%" : "—")
+                        .font(.system(size: 34, weight: .semibold, design: .rounded))
+                        .monospacedDigit()
+                }
+                Spacer()
+                VStack(alignment: .trailing, spacing: 4) {
+                    Text(L10n.t("battery.state"))
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    Text(chargingLabel)
+                        .font(.headline)
+                }
             }
-            Spacer()
-            VStack(alignment: .trailing, spacing: 4) {
-                Text(L10n.t("battery.state"))
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                Text(chargingLabel)
-                    .font(.headline)
+            HStack {
+                healthMetric(
+                    title: L10n.t("battery.cycle"),
+                    value: cycleCountLabel
+                )
+                Spacer()
+                healthMetric(
+                    title: L10n.t("battery.design"),
+                    value: designCapacityLabel
+                )
             }
+            Text(L10n.t("battery.health_note"))
+                .font(.caption)
+                .foregroundStyle(.secondary)
         }
+    }
+
+    private func healthMetric(title: String, value: String) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(title)
+                .font(.caption)
+                .foregroundStyle(.secondary)
+            Text(value)
+                .font(.subheadline.weight(.semibold))
+                .monospacedDigit()
+        }
+    }
+
+    private var cycleCountLabel: String {
+        guard let count = monitor.snapshot.cycleCount else { return "—" }
+        return L10n.t("battery.cycle_value", count)
+    }
+
+    private var designCapacityLabel: String {
+        guard let milliampHours = monitor.snapshot.designCapacityMilliampHours else { return "—" }
+        return L10n.t("battery.design_value", milliampHours)
     }
 
     private var chargingLabel: String {
@@ -237,6 +274,23 @@ struct SettingsView: View {
             SettingsRow(icon: "bell.fill", title: L10n.t("toggle.notifications")) {
                 Toggle("", isOn: $settings.notificationsEnabled)
                     .labelsHidden()
+            }
+            Text(L10n.t("notify.once_note"))
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            if settings.isNotificationSnoozed {
+                HStack {
+                    Text(L10n.t("notify.snooze_active"))
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    Spacer()
+                    Button(L10n.t("notify.snooze_clear")) {
+                        settings.clearNotificationSnooze()
+                    }
+                    .buttonStyle(.borderless)
+                    .font(.caption)
+                }
             }
             Divider()
             SettingsRow(icon: "power", title: L10n.t("toggle.login")) {

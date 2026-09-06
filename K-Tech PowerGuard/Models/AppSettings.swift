@@ -18,6 +18,11 @@ final class AppSettings: ObservableObject {
         static let useCustomAccent = "useCustomAccent"
         static let language = "appLanguage"
         static let glassIntensity = "glassIntensity"
+        static let lastLowNotifyAt = "lastLowNotifyAt"
+        static let lastHighNotifyAt = "lastHighNotifyAt"
+        static let wasBelowLower = "wasBelowLower"
+        static let wasAboveUpper = "wasAboveUpper"
+        static let notificationsSnoozedUntil = "notificationsSnoozedUntil"
     }
 
     @Published var lowerThreshold: Int {
@@ -52,6 +57,26 @@ final class AppSettings: ObservableObject {
         didSet { UserDefaults.standard.set(glassIntensity.rawValue, forKey: Keys.glassIntensity) }
     }
 
+    @Published var lastLowNotifyAt: Date? {
+        didSet { persistOptionalDate(lastLowNotifyAt, key: Keys.lastLowNotifyAt) }
+    }
+
+    @Published var lastHighNotifyAt: Date? {
+        didSet { persistOptionalDate(lastHighNotifyAt, key: Keys.lastHighNotifyAt) }
+    }
+
+    @Published var wasBelowLower: Bool {
+        didSet { UserDefaults.standard.set(wasBelowLower, forKey: Keys.wasBelowLower) }
+    }
+
+    @Published var wasAboveUpper: Bool {
+        didSet { UserDefaults.standard.set(wasAboveUpper, forKey: Keys.wasAboveUpper) }
+    }
+
+    @Published var notificationsSnoozedUntil: Date? {
+        didSet { persistOptionalDate(notificationsSnoozedUntil, key: Keys.notificationsSnoozedUntil) }
+    }
+
     @Published var theme: ThemeColors
 
     @Published var customAccent: Color {
@@ -72,6 +97,11 @@ final class AppSettings: ObservableObject {
         upperThreshold = defaults.object(forKey: Keys.upperThreshold) as? Int ?? 80
         launchAtLogin = defaults.object(forKey: Keys.launchAtLogin) as? Bool ?? false
         notificationsEnabled = defaults.object(forKey: Keys.notificationsEnabled) as? Bool ?? true
+        lastLowNotifyAt = defaults.object(forKey: Keys.lastLowNotifyAt) as? Date
+        lastHighNotifyAt = defaults.object(forKey: Keys.lastHighNotifyAt) as? Date
+        wasBelowLower = defaults.bool(forKey: Keys.wasBelowLower)
+        wasAboveUpper = defaults.bool(forKey: Keys.wasAboveUpper)
+        notificationsSnoozedUntil = defaults.object(forKey: Keys.notificationsSnoozedUntil) as? Date
 
         let langRaw = defaults.string(forKey: Keys.language) ?? AppLanguage.ja.rawValue
         language = AppLanguage(rawValue: langRaw) ?? .ja
@@ -110,5 +140,31 @@ final class AppSettings: ObservableObject {
 
     var isValidThresholds: Bool {
         lowerThreshold >= 5 && upperThreshold <= 100 && lowerThreshold < upperThreshold
+    }
+
+    var isNotificationSnoozed: Bool {
+        guard let until = notificationsSnoozedUntil else { return false }
+        return Date() < until
+    }
+
+    func clearExpiredNotificationSnooze() {
+        guard let until = notificationsSnoozedUntil, Date() >= until else { return }
+        notificationsSnoozedUntil = nil
+    }
+
+    func snoozeNotifications(hours: Double = 1) {
+        notificationsSnoozedUntil = Date().addingTimeInterval(hours * 60 * 60)
+    }
+
+    func clearNotificationSnooze() {
+        notificationsSnoozedUntil = nil
+    }
+
+    private func persistOptionalDate(_ date: Date?, key: String) {
+        if let date {
+            UserDefaults.standard.set(date, forKey: key)
+        } else {
+            UserDefaults.standard.removeObject(forKey: key)
+        }
     }
 }
