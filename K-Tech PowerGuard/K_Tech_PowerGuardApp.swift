@@ -39,6 +39,20 @@ private struct MenuBarContent: View {
         Group {
             if monitor.snapshot.isPresent {
                 Text(menuStatusLine)
+                if let cycle = monitor.snapshot.cycleCount {
+                    Text(L10n.t("battery.menu_cycle", cycle))
+                }
+            }
+            if settings.notificationsEnabled {
+                if settings.isNotificationSnoozed {
+                    Button(L10n.t("menu.snooze_clear")) {
+                        settings.clearNotificationSnooze()
+                    }
+                } else {
+                    Button(L10n.t("menu.snooze")) {
+                        settings.snoozeNotifications(hours: 1)
+                    }
+                }
             }
             Button(L10n.t("menu.settings")) {
                 NSApp.activate(ignoringOtherApps: true)

@@ -6,12 +6,7 @@ final class BatteryMonitor: ObservableObject {
     @Published private(set) var snapshot = BatteryService.currentSnapshot()
 
     private var timer: Timer?
-    private var lastLowNotify: Date?
-    private var lastHighNotify: Date?
-    private let cooldown: TimeInterval = 30 * 60
-
-    private var wasBelowLower = false
-    private var wasAboveUpper = false
+    private let cooldown: TimeInterval = 60 * 60
 
     func start(settings: AppSettings) {
         timer?.invalidate()
@@ -35,36 +30,38 @@ final class BatteryMonitor: ObservableObject {
         let settings = AppSettings.shared
         snapshot = BatteryService.currentSnapshot()
         BatteryHistoryStore.shared.record(snapshot)
+        settings.clearExpiredNotificationSnooze()
         guard snapshot.isPresent, settings.notificationsEnabled, settings.isValidThresholds else { return }
+        guard !settings.isNotificationSnoozed else { return }
 
         let lower = settings.lowerThreshold
         let upper = settings.upperThreshold
         let level = snapshot.levelPercent
 
         if !snapshot.isCharging && level <= lower {
-            if !wasBelowLower, shouldFire(last: lastLowNotify) {
+            if !settings.wasBelowLower, shouldFire(last: settings.lastLowNotifyAt) {
                 NotificationService.notify(
                     title: "K-Tech PowerGuard",
                     body: L10n.t("notify.low_body", level, lower)
                 )
-                lastLowNotify = Date()
+                settings.lastLowNotifyAt = Date()
             }
-            wasBelowLower = true
+            settings.wasBelowLower = true
         } else if level > lower + 3 {
-            wasBelowLower = false
+            settings.wasBelowLower = false
         }
 
         if snapshot.isCharging && level >= upper {
-            if !wasAboveUpper, shouldFire(last: lastHighNotify) {
+            if !settings.wasAboveUpper, shouldFire(last: settings.lastHighNotifyAt) {
                 NotificationService.notify(
                     title: "K-Tech PowerGuard",
                     body: L10n.t("notify.high_body", level, upper)
                 )
-                lastHighNotify = Date()
+                settings.lastHighNotifyAt = Date()
             }
-            wasAboveUpper = true
+            settings.wasAboveUpper = true
         } else if level < upper - 3 {
-            wasAboveUpper = false
+            settings.wasAboveUpper = false
         }
     }
 

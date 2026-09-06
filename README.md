@@ -19,14 +19,16 @@
 - **タブ式設定画面** — 一般 / 履歴 / 表示（13インチなど小さい画面でも見やすく）
 - **ガラス効果** — オフ / 弱 / 中 / 強 / 最大（Neo カラーと組み合わせ可能）
 - **MacBook Neo 4色** をワンタップで切替 + カスタムアクセント色
+- **同じ状態では通知は1回** — 下限／上限に入ったときだけ。メニューから1時間止められます
+- **サイクル数・設計容量** — 設定画面に表示のみ（充電の停止や寿命判定はしません）
 - **ログイン時に起動**（設定で ON/OFF）
 - **Apple Watch** — Mac の通知を Watch に表示する設定がオンなら届くことがあります（専用 Watch アプリはありません）
 
 ## ダウンロード
 
-[GitHub Releases](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest) から最新の `K-Tech-PowerGuard-*.dmg` を取得してください（現在 **v1.0.7**）。
+[GitHub Releases](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest) から最新の `K-Tech-PowerGuard-*.dmg` を取得してください（現在 **v1.1.0**）。
 
-直接リンク: [K-Tech-PowerGuard-1.0.7.dmg](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/download/v1.0.7/K-Tech-PowerGuard-1.0.7.dmg)
+直接リンク: [K-Tech-PowerGuard-1.1.0.dmg](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/download/v1.1.0/K-Tech-PowerGuard-1.1.0.dmg)
 
 案内:
 
@@ -55,7 +57,7 @@ sudo xcodebuild -license accept
 ./scripts/build-dmg.sh
 ```
 
-→ `dist/K-Tech-PowerGuard-1.0.7.dmg` ができます。詳細は [dist/ビルド手順.txt](dist/ビルド手順.txt)
+→ `dist/K-Tech-PowerGuard-1.1.0.dmg` ができます。詳細は [dist/ビルド手順.txt](dist/ビルド手順.txt)
 
 1. DMG を開く  
 2. **K-Tech PowerGuard** を **Applications** にドラッグ  
@@ -72,7 +74,7 @@ sudo xcodebuild -license accept
 # clone したフォルダで（GitHub 上の名前はハイフン）
 cd K-Tech-PowerGuard
 ./scripts/build-dmg.sh
-# → dist/K-Tech-PowerGuard-1.0.7.dmg
+# → dist/K-Tech-PowerGuard-1.1.0.dmg
 ```
 
 Xcode 26 / macOS 14 以上を想定。`K-Tech PowerGuard.xcodeproj` を開いて Run も可能です。
