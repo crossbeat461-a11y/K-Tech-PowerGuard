@@ -33,9 +33,9 @@ struct AboutView: View {
 
             VStack(spacing: 10) {
                 Button {
-                    openURL(AppMetadata.studioHomeURL)
+                    openURL(AppMetadata.labHomeURL)
                 } label: {
-                    Text(L10n.t("about.open_studio"))
+                    Text(L10n.t("about.open_lab"))
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)

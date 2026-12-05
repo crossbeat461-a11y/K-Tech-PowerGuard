@@ -26,15 +26,15 @@
 
 ## ダウンロード
 
-[GitHub Releases](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest) から最新の `K-Tech-PowerGuard-*.dmg` を取得してください（現在 **v1.1.0**）。
+[GitHub Releases](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest) から最新の `K-Tech-PowerGuard-*.dmg` を取得してください（現在 **v1.1.1**）。
 
-直接リンク: [K-Tech-PowerGuard-1.1.0.dmg](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/download/v1.1.0/K-Tech-PowerGuard-1.1.0.dmg)
+直接リンク: [K-Tech-PowerGuard-1.1.1.dmg](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/download/v1.1.1/K-Tech-PowerGuard-1.1.1.dmg)
 
 案内:
 
-- LP: https://powerguard-lp.vercel.app/
-- Homepage: https://k-tech-lab.vercel.app/
-- アプリ更新: https://k-tech-lab.vercel.app/updates/
+- LP: https://k-techlab.com/powerguard/
+- Homepage: https://k-techlab.com/
+- アプリ更新: https://k-techlab.com/updates/
 - note マガジン: https://note.com/ktech_dev/m/m3f0d8fa48ef9
 - 入口 note: https://note.com/ktech_dev/n/n54fab14afae1
 
@@ -44,7 +44,7 @@
 
 - 本ソフトウェア（K-Tech PowerGuard）の **ダウンロード・インストール・利用は、すべて利用者自身の判断と責任** で行ってください。
 - **お使いの Mac の環境（macOS のバージョン、機種、セキュリティ設定、通知設定、ログイン項目、他アプリとの競合など）によっては、インストールできない、起動しない、通知が出ない、期待どおり動作しない** 場合があります。開発者は **すべての環境での動作を保証しません**。
-- 開発者（K-Tech Studio）は、**インストールの成功、継続的な正常動作、通知の到達、バッテリー寿命・本体・データへの影響** などについて、**いかなる保証も行いません**。
+- 開発者（K-Tech Lab）は、**インストールの成功、継続的な正常動作、通知の到達、バッテリー寿命・本体・データへの影響** などについて、**いかなる保証も行いません**。
 - **DMG からインストールする、または本ソフトウェアを利用開始した時点で**、上記および [MIT ライセンス](LICENSE) の内容を **理解し、同意したもの** とみなします。
 - 本ソフトウェアの利用（インストールを含む）に関連して生じた **いかなる損害・不利益** についても、開発者・著作権者は **MIT ライセンスおよび適用される法令の範囲内でのみ** 責任を負い、それを超える責任の追及は受けません。
 
@@ -57,7 +57,7 @@ sudo xcodebuild -license accept
 ./scripts/build-dmg.sh
 ```
 
-→ `dist/K-Tech-PowerGuard-1.1.0.dmg` ができます。詳細は [dist/ビルド手順.txt](dist/ビルド手順.txt)
+→ `dist/K-Tech-PowerGuard-1.1.1.dmg` ができます。詳細は [dist/ビルド手順.txt](dist/ビルド手順.txt)
 
 1. DMG を開く  
 2. **K-Tech PowerGuard** を **Applications** にドラッグ  
@@ -74,7 +74,7 @@ sudo xcodebuild -license accept
 # clone したフォルダで（GitHub 上の名前はハイフン）
 cd K-Tech-PowerGuard
 ./scripts/build-dmg.sh
-# → dist/K-Tech-PowerGuard-1.1.0.dmg
+# → dist/K-Tech-PowerGuard-1.1.1.dmg
 ```
 
 Xcode 26 / macOS 14 以上を想定。`K-Tech PowerGuard.xcodeproj` を開いて Run も可能です。
@@ -106,7 +106,7 @@ MIT — 詳細は [LICENSE](LICENSE)
 
 - You **download, install, and use** K-Tech PowerGuard **at your own risk and responsibility**.
 - **Depending on your Mac environment** (macOS version, hardware model, security settings, notification settings, login items, conflicts with other apps, etc.), the app **may fail to install, fail to launch, fail to notify, or not behave as expected**. The developer **does not guarantee operation in every environment**.
-- The developer (K-Tech Studio) **does not warrant** successful installation, ongoing correct operation, delivery of notifications, or any effect on battery life, hardware, or data.
+- The developer (K-Tech Lab) **does not warrant** successful installation, ongoing correct operation, delivery of notifications, or any effect on battery life, hardware, or data.
 - **By installing from the DMG or starting to use the software**, you **acknowledge and agree** to this disclaimer and the MIT License.
 - To the **maximum extent permitted by applicable law**, the authors and copyright holders **shall not be liable** for any damages or losses arising from installation or use of this software, except as stated in the MIT License.
 
