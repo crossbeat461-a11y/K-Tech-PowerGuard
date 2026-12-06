@@ -26,9 +26,7 @@
 
 ## ダウンロード
 
-[GitHub Releases](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest) から最新の `K-Tech-PowerGuard-*.dmg` を取得してください（現在 **v1.1.1**）。
-
-直接リンク: [K-Tech-PowerGuard-1.1.1.dmg](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/download/v1.1.1/K-Tech-PowerGuard-1.1.1.dmg)
+[GitHub Releases](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest) から最新の `K-Tech-PowerGuard-*.dmg` を取得してください。
 
 案内:
 
