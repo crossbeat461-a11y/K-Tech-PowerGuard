@@ -1,6 +1,6 @@
 # K-Tech PowerGuard
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_studio)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_lab)
 
 **すべての Mac** で使える、メニューバー常駐のバッテリー通知アプリです。MacBook Neo の4色（**Silver · Blush · Citrus · Indigo**）をテーマとして選べます。無償配布（MIT）。
 
@@ -90,7 +90,7 @@ Xcode 26 / macOS 14 以上を想定。`K-Tech PowerGuard.xcodeproj` を開いて
 
 ## 支援
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 ## ライセンス
 
