@@ -12,6 +12,7 @@
 - **上限（デフォルト 80%）** — 充電中に上回ったら「コンセントを外す」通知（充電の物理停止は macOS では行いません）
 - しきい値は設定画面で変更可能
 - **表示言語:** 日本語（初期値） / English（設定で切替）
+- **設定画面** — [Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab) へ開くボタン（v1.2.0）
 - **お使いの Mac** — 設定画面にモデル名・チップを自動表示（Air / Pro / Neo / mini など）
 - **バッテリー使用状況** — 今日の駆動時間・充電時間を表示
 - **充電履歴** — セッションごとの開始時刻・所要時間・残量の変化
@@ -55,7 +56,7 @@ sudo xcodebuild -license accept
 ./scripts/build-dmg.sh
 ```
 
-→ `dist/K-Tech-PowerGuard-1.1.1.dmg` ができます。詳細は [dist/ビルド手順.txt](dist/ビルド手順.txt)
+→ `dist/K-Tech-PowerGuard-1.2.0.dmg` ができます。詳細は [dist/ビルド手順.txt](dist/ビルド手順.txt)
 
 1. DMG を開く  
 2. **K-Tech PowerGuard** を **Applications** にドラッグ  
@@ -72,7 +73,7 @@ sudo xcodebuild -license accept
 # clone したフォルダで（GitHub 上の名前はハイフン）
 cd K-Tech-PowerGuard
 ./scripts/build-dmg.sh
-# → dist/K-Tech-PowerGuard-1.1.1.dmg
+# → dist/K-Tech-PowerGuard-1.2.0.dmg
 ```
 
 Xcode 26 / macOS 14 以上を想定。`K-Tech PowerGuard.xcodeproj` を開いて Run も可能です。

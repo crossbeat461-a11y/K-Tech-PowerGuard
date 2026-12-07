@@ -4,6 +4,7 @@ import AppKit
 struct SettingsView: View {
     @ObservedObject var settings: AppSettings
     @ObservedObject var monitor: BatteryMonitor
+    @Environment(\.openURL) private var openURL
     @State private var selectedTab: SettingsTab = .general
 
     var body: some View {
@@ -53,6 +54,9 @@ struct SettingsView: View {
             }
             SettingsCard(settings: settings) {
                 togglesContent
+            }
+            SettingsCard(settings: settings) {
+                buyMeACoffeeContent
             }
             SettingsCard(settings: settings) {
                 aboutContent
@@ -300,6 +304,26 @@ struct SettingsView: View {
         }
         .onChange(of: settings.launchAtLogin) { _, newValue in
             syncLoginItem(enabled: newValue)
+        }
+    }
+
+    private var buyMeACoffeeContent: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            SettingsRow(
+                icon: "cup.and.saucer.fill",
+                title: L10n.t("settings.bmc.title"),
+                subtitle: L10n.t("settings.bmc.subtitle")
+            ) {
+                EmptyView()
+            }
+            Button {
+                openURL(AppMetadata.buyMeACoffeeURL)
+            } label: {
+                Text(L10n.t("settings.bmc.button"))
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(.borderedProminent)
+            .tint(settings.theme.accent)
         }
     }
 
