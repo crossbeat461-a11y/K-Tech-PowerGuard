@@ -53,6 +53,9 @@ struct SettingsView: View {
                 thresholdsContent
             }
             SettingsCard(settings: settings) {
+                batterySystemSettingsContent
+            }
+            SettingsCard(settings: settings) {
                 togglesContent
             }
             SettingsCard(settings: settings) {
@@ -270,6 +273,25 @@ struct SettingsView: View {
                     .monospacedDigit()
             }
             Slider(value: binding, in: range, step: 1)
+        }
+    }
+
+    private var batterySystemSettingsContent: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            SettingsRow(
+                icon: "battery.100.bolt",
+                title: L10n.t("settings.battery_system.title"),
+                subtitle: L10n.t("settings.battery_system.subtitle")
+            ) {
+                EmptyView()
+            }
+            Button {
+                openURL(AppMetadata.batteryChargingSettingsURL)
+            } label: {
+                Text(L10n.t("settings.battery_system.button"))
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(.bordered)
         }
     }
 
