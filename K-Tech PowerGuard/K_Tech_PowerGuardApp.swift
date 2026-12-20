@@ -4,15 +4,16 @@ import SwiftUI
 struct K_Tech_PowerGuardApp: App {
     @StateObject private var settings = AppSettings.shared
     @StateObject private var monitor = BatteryMonitor()
+    @StateObject private var updateChecker = UpdateChecker.shared
 
     var body: some Scene {
         MenuBarExtra("K-Tech PowerGuard", systemImage: menuSymbol) {
-            MenuBarContent(settings: settings, monitor: monitor)
+            MenuBarContent(settings: settings, monitor: monitor, updateChecker: updateChecker)
         }
         .menuBarExtraStyle(.menu)
 
         Window(L10n.t("settings.window_title"), id: "settings") {
-            SettingsView(settings: settings, monitor: monitor)
+            SettingsView(settings: settings, monitor: monitor, updateChecker: updateChecker)
         }
         .defaultSize(width: 440, height: 580)
 
@@ -33,7 +34,9 @@ struct K_Tech_PowerGuardApp: App {
 private struct MenuBarContent: View {
     @ObservedObject var settings: AppSettings
     @ObservedObject var monitor: BatteryMonitor
+    @ObservedObject var updateChecker: UpdateChecker
     @Environment(\.openWindow) private var openWindow
+    @Environment(\.openURL) private var openURL
 
     var body: some View {
         Group {
@@ -41,6 +44,11 @@ private struct MenuBarContent: View {
                 Text(menuStatusLine)
                 if let cycle = monitor.snapshot.cycleCount {
                     Text(L10n.t("battery.menu_cycle", cycle))
+                }
+            }
+            if let version = updateChecker.availableVersion {
+                Button(L10n.t("menu.update_available", version)) {
+                    openURL(AppMetadata.releasesURL)
                 }
             }
             if settings.notificationsEnabled {
@@ -73,6 +81,7 @@ private struct MenuBarContent: View {
                 if settings.launchAtLogin != LoginItemService.isEnabled() {
                     try? LoginItemService.setEnabled(settings.launchAtLogin)
                 }
+                await updateChecker.checkIfDue()
             }
             monitor.start(settings: settings)
         }

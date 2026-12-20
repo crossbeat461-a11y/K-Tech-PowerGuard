@@ -3,128 +3,122 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		F00100000000000000000001 /* K_Tech_PowerGuardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000001 /* K_Tech_PowerGuardApp.swift */; };
-		F00100000000000000000002 /* NeoTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000002 /* NeoTheme.swift */; };
-		F00100000000000000000003 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000003 /* AppSettings.swift */; };
-		F00100000000000000000004 /* BatteryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000004 /* BatteryService.swift */; };
-		F00100000000000000000005 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000005 /* NotificationService.swift */; };
-		F00100000000000000000006 /* LoginItemService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000006 /* LoginItemService.swift */; };
-		F00100000000000000000007 /* BatteryMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000007 /* BatteryMonitor.swift */; };
-		F00100000000000000000008 /* NeoPresetPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000008 /* NeoPresetPicker.swift */; };
-		F00100000000000000000009 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000009 /* SettingsView.swift */; };
-		F00100000000000000000010 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000011 /* L10n.swift */; };
-		F00100000000000000000012 /* AppMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000012 /* AppMetadata.swift */; };
-		F00100000000000000000013 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000013 /* AboutView.swift */; };
-		F00100000000000000000014 /* MacHardwareInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000014 /* MacHardwareInfo.swift */; };
-		F00100000000000000000015 /* BatteryHistoryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000015 /* BatteryHistoryModels.swift */; };
-		F00100000000000000000016 /* BatteryHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000016 /* BatteryHistoryStore.swift */; };
-		F00100000000000000000017 /* BatteryHistorySection.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000017 /* BatteryHistorySection.swift */; };
-		F00100000000000000000018 /* GlassIntensity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000018 /* GlassIntensity.swift */; };
-		F00100000000000000000019 /* SettingsComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000019 /* SettingsComponents.swift */; };
-		F00100000000000000000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000020 /* Assets.xcassets */; };
+		11BBEBBC2EC4C64E33313842 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1110AEC59971F711B60530E8 /* AboutView.swift */; };
+		22F1F28B964187FCD5D5E8B7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F84E3929B7B159837F2DB277 /* Assets.xcassets */; };
+		27F504FA086EB7803FCA8208 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2957ADF714A667CF1AF71E8B /* AppSettings.swift */; };
+		41E3674E322E2A5D4C987CB4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71618D717B426BC9D0C6E9B8 /* SettingsView.swift */; };
+		436DA4ADE0712536E4E136E9 /* K_Tech_PowerGuardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DC276F07DB70307EDFDF390 /* K_Tech_PowerGuardApp.swift */; };
+		5B5162E9D37C086F4CAF89DB /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F252D6DE862DEB5DF1F31E2 /* NotificationService.swift */; };
+		5B7038ADA62760BFBEC5DBC5 /* AppMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F202853C8F83AEE7B32E1EC /* AppMetadata.swift */; };
+		656BD16210FE59BC9A491B86 /* UpdateChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA8728901AB0D095D1226E7 /* UpdateChecker.swift */; };
+		78991D3B004AF80C2EC71C53 /* BatteryHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F2D92FF8E03D53422D3DE4 /* BatteryHistoryStore.swift */; };
+		93A776B9C2BDFD6023568EBC /* BatteryHistoryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D7B40E25951591FB6F6CE6A /* BatteryHistoryModels.swift */; };
+		9AFD98235933469BB7306348 /* NeoPresetPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F504911A26034E446B8271 /* NeoPresetPicker.swift */; };
+		A2BACD557C65B6D1ED51E66C /* BatteryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3786B7EE4A4752B2A194FDC4 /* BatteryService.swift */; };
+		A6B21EA80180DD27E8CEE15E /* BatteryHistorySection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB0C9692F08137CD41B7E49 /* BatteryHistorySection.swift */; };
+		B13AD0BAF2F45B377877B1C9 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F38CFAC8D418660B15AED80 /* L10n.swift */; };
+		B901A843B6E21543A57D2954 /* SettingsComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D75B342EA90A27B0CFECAD7A /* SettingsComponents.swift */; };
+		B92C8F533127350762C10A2D /* MacHardwareInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA591ACBF93DB0206281C1B5 /* MacHardwareInfo.swift */; };
+		C49F50B8E09A05C39092AA0F /* GlassIntensity.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6B16B79730907FBB8FA5026 /* GlassIntensity.swift */; };
+		CD94405126930ECB9D8311F9 /* BatteryMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEA6C63436EE17ABA019E67F /* BatteryMonitor.swift */; };
+		E5B6A9A9E791F783BFE507A3 /* NeoTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 966C3BAB3D2CCEDDC1D3E518 /* NeoTheme.swift */; };
+		FCDACCD9E5A92A1118C01B4F /* LoginItemService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A520C6E9A450B763AC66F67B /* LoginItemService.swift */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		F00200000000000000000001 /* K_Tech_PowerGuardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = K_Tech_PowerGuardApp.swift; sourceTree = "<group>"; };
-		F00200000000000000000002 /* NeoTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeoTheme.swift; sourceTree = "<group>"; };
-		F00200000000000000000003 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
-		F00200000000000000000004 /* BatteryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryService.swift; sourceTree = "<group>"; };
-		F00200000000000000000005 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
-		F00200000000000000000006 /* LoginItemService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemService.swift; sourceTree = "<group>"; };
-		F00200000000000000000007 /* BatteryMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMonitor.swift; sourceTree = "<group>"; };
-		F00200000000000000000008 /* NeoPresetPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeoPresetPicker.swift; sourceTree = "<group>"; };
-		F00200000000000000000009 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
-		F00200000000000000000011 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
-		F00200000000000000000012 /* AppMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMetadata.swift; sourceTree = "<group>"; };
-		F00200000000000000000014 /* MacHardwareInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacHardwareInfo.swift; sourceTree = "<group>"; };
-		F00200000000000000000013 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
-		F00200000000000000000015 /* BatteryHistoryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistoryModels.swift; sourceTree = "<group>"; };
-		F00200000000000000000016 /* BatteryHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistoryStore.swift; sourceTree = "<group>"; };
-		F00200000000000000000017 /* BatteryHistorySection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistorySection.swift; sourceTree = "<group>"; };
-		F00200000000000000000018 /* GlassIntensity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassIntensity.swift; sourceTree = "<group>"; };
-		F00200000000000000000019 /* SettingsComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsComponents.swift; sourceTree = "<group>"; };
-		F00200000000000000000010 /* K-Tech PowerGuard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "K-Tech PowerGuard.entitlements"; sourceTree = "<group>"; };
-		F00200000000000000000020 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		F00300000000000000000001 /* K-Tech PowerGuard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "K-Tech PowerGuard.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0EB0C9692F08137CD41B7E49 /* BatteryHistorySection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistorySection.swift; sourceTree = "<group>"; };
+		1110AEC59971F711B60530E8 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		2957ADF714A667CF1AF71E8B /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		29F2D92FF8E03D53422D3DE4 /* BatteryHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistoryStore.swift; sourceTree = "<group>"; };
+		2F252D6DE862DEB5DF1F31E2 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		2F38CFAC8D418660B15AED80 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		3281E7004167921116CF0531 /* K-Tech PowerGuard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "K-Tech PowerGuard.entitlements"; sourceTree = "<group>"; };
+		3786B7EE4A4752B2A194FDC4 /* BatteryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryService.swift; sourceTree = "<group>"; };
+		42F504911A26034E446B8271 /* NeoPresetPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeoPresetPicker.swift; sourceTree = "<group>"; };
+		6F202853C8F83AEE7B32E1EC /* AppMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMetadata.swift; sourceTree = "<group>"; };
+		71618D717B426BC9D0C6E9B8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8D7B40E25951591FB6F6CE6A /* BatteryHistoryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistoryModels.swift; sourceTree = "<group>"; };
+		966C3BAB3D2CCEDDC1D3E518 /* NeoTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeoTheme.swift; sourceTree = "<group>"; };
+		9DC276F07DB70307EDFDF390 /* K_Tech_PowerGuardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = K_Tech_PowerGuardApp.swift; sourceTree = "<group>"; };
+		A520C6E9A450B763AC66F67B /* LoginItemService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemService.swift; sourceTree = "<group>"; };
+		BA591ACBF93DB0206281C1B5 /* MacHardwareInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacHardwareInfo.swift; sourceTree = "<group>"; };
+		BEA8728901AB0D095D1226E7 /* UpdateChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateChecker.swift; sourceTree = "<group>"; };
+		C3F463949C8822C53E880111 /* K-Tech PowerGuard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "K-Tech PowerGuard.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D6B16B79730907FBB8FA5026 /* GlassIntensity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassIntensity.swift; sourceTree = "<group>"; };
+		D75B342EA90A27B0CFECAD7A /* SettingsComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsComponents.swift; sourceTree = "<group>"; };
+		F84E3929B7B159837F2DB277 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FEA6C63436EE17ABA019E67F /* BatteryMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMonitor.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFrameworksBuildPhase section */
-		F00400000000000000000001 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXFrameworksBuildPhase section */
-
 /* Begin PBXGroup section */
-		F00500000000000000000001 = {
+		2346EEA76597EC5900AFBFAD /* K-Tech PowerGuard */ = {
 			isa = PBXGroup;
 			children = (
-				F00500000000000000000002 /* K-Tech PowerGuard */,
-				F00500000000000000000003 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		F00500000000000000000002 /* K-Tech PowerGuard */ = {
-			isa = PBXGroup;
-			children = (
-				F00200000000000000000001 /* K_Tech_PowerGuardApp.swift */,
-				F00500000000000000000004 /* Models */,
-				F00500000000000000000005 /* Services */,
-				F00500000000000000000006 /* Views */,
-				F00200000000000000000020 /* Assets.xcassets */,
-				F00200000000000000000010 /* K-Tech PowerGuard.entitlements */,
+				F84E3929B7B159837F2DB277 /* Assets.xcassets */,
+				9DC276F07DB70307EDFDF390 /* K_Tech_PowerGuardApp.swift */,
+				3281E7004167921116CF0531 /* K-Tech PowerGuard.entitlements */,
+				7654FABEECE08E7F66B97E39 /* Models */,
+				787E6D2C55A4198D1F3BD90B /* Services */,
+				B843F50BCE441D5E6460B893 /* Views */,
 			);
 			path = "K-Tech PowerGuard";
 			sourceTree = "<group>";
 		};
-		F00500000000000000000003 /* Products */ = {
+		62CD43FF671919B40A594D1C = {
 			isa = PBXGroup;
 			children = (
-				F00300000000000000000001 /* K-Tech PowerGuard.app */,
+				2346EEA76597EC5900AFBFAD /* K-Tech PowerGuard */,
+				AA951EA2C44AD60D205D2C31 /* Products */,
 			);
-			name = Products;
 			sourceTree = "<group>";
 		};
-		F00500000000000000000004 /* Models */ = {
+		7654FABEECE08E7F66B97E39 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				F00200000000000000000002 /* NeoTheme.swift */,
-				F00200000000000000000003 /* AppSettings.swift */,
-				F00200000000000000000011 /* L10n.swift */,
-				F00200000000000000000012 /* AppMetadata.swift */,
-				F00200000000000000000014 /* MacHardwareInfo.swift */,
-				F00200000000000000000015 /* BatteryHistoryModels.swift */,
-				F00200000000000000000018 /* GlassIntensity.swift */,
+				6F202853C8F83AEE7B32E1EC /* AppMetadata.swift */,
+				2957ADF714A667CF1AF71E8B /* AppSettings.swift */,
+				8D7B40E25951591FB6F6CE6A /* BatteryHistoryModels.swift */,
+				D6B16B79730907FBB8FA5026 /* GlassIntensity.swift */,
+				2F38CFAC8D418660B15AED80 /* L10n.swift */,
+				BA591ACBF93DB0206281C1B5 /* MacHardwareInfo.swift */,
+				966C3BAB3D2CCEDDC1D3E518 /* NeoTheme.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
 		};
-		F00500000000000000000005 /* Services */ = {
+		787E6D2C55A4198D1F3BD90B /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				F00200000000000000000004 /* BatteryService.swift */,
-				F00200000000000000000005 /* NotificationService.swift */,
-				F00200000000000000000006 /* LoginItemService.swift */,
-				F00200000000000000000007 /* BatteryMonitor.swift */,
-				F00200000000000000000016 /* BatteryHistoryStore.swift */,
+				29F2D92FF8E03D53422D3DE4 /* BatteryHistoryStore.swift */,
+				FEA6C63436EE17ABA019E67F /* BatteryMonitor.swift */,
+				3786B7EE4A4752B2A194FDC4 /* BatteryService.swift */,
+				A520C6E9A450B763AC66F67B /* LoginItemService.swift */,
+				2F252D6DE862DEB5DF1F31E2 /* NotificationService.swift */,
+				BEA8728901AB0D095D1226E7 /* UpdateChecker.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
 		};
-		F00500000000000000000006 /* Views */ = {
+		AA951EA2C44AD60D205D2C31 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				F00200000000000000000008 /* NeoPresetPicker.swift */,
-				F00200000000000000000009 /* SettingsView.swift */,
-				F00200000000000000000013 /* AboutView.swift */,
-				F00200000000000000000017 /* BatteryHistorySection.swift */,
-				F00200000000000000000019 /* SettingsComponents.swift */,
+				C3F463949C8822C53E880111 /* K-Tech PowerGuard.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B843F50BCE441D5E6460B893 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1110AEC59971F711B60530E8 /* AboutView.swift */,
+				0EB0C9692F08137CD41B7E49 /* BatteryHistorySection.swift */,
+				42F504911A26034E446B8271 /* NeoPresetPicker.swift */,
+				D75B342EA90A27B0CFECAD7A /* SettingsComponents.swift */,
+				71618D717B426BC9D0C6E9B8 /* SettingsView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -132,131 +126,224 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		F00600000000000000000001 /* K-Tech PowerGuard */ = {
+		C1293F7E05F09D7AD220CA9C /* K-Tech PowerGuard */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F00700000000000000000003 /* Build configuration list for PBXNativeTarget "K-Tech PowerGuard" */;
+			buildConfigurationList = 3E2AD98EFE206E89F4B341CC /* Build configuration list for PBXNativeTarget "K-Tech PowerGuard" */;
 			buildPhases = (
-				F00800000000000000000001 /* Sources */,
-				F00B00000000000000000001 /* Resources */,
-				F00400000000000000000001 /* Frameworks */,
+				149FDB37730962780E7BEAA0 /* Sources */,
+				11B16715C9E62601A3880B09 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = "K-Tech PowerGuard";
+			packageProductDependencies = (
+			);
 			productName = "K-Tech PowerGuard";
-			productReference = F00300000000000000000001 /* K-Tech PowerGuard.app */;
+			productReference = C3F463949C8822C53E880111 /* K-Tech PowerGuard.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		F00900000000000000000001 /* Project object */ = {
+		8FFFFF05EE8D5B99882C23C8 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
-				LastUpgradeCheck = 1500;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
 			};
-			buildConfigurationList = F00700000000000000000001 /* Build configuration list for PBXProject "K-Tech PowerGuard" */;
-			compatibilityVersion = "Xcode 14.0";
-			developmentRegion = ja;
+			buildConfigurationList = C463A98358700E5BE6648785 /* Build configuration list for PBXProject "K-Tech PowerGuard" */;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
-				ja,
 				Base,
+				en,
 			);
-			mainGroup = F00500000000000000000001;
-			productRefGroup = F00500000000000000000003 /* Products */;
+			mainGroup = 62CD43FF671919B40A594D1C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AA951EA2C44AD60D205D2C31 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				F00600000000000000000001 /* K-Tech PowerGuard */,
+				C1293F7E05F09D7AD220CA9C /* K-Tech PowerGuard */,
 			);
 		};
 /* End PBXProject section */
 
-/* Begin PBXSourcesBuildPhase section */
-		F00800000000000000000001 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				F00100000000000000000001 /* K_Tech_PowerGuardApp.swift in Sources */,
-				F00100000000000000000002 /* NeoTheme.swift in Sources */,
-				F00100000000000000000003 /* AppSettings.swift in Sources */,
-				F00100000000000000000004 /* BatteryService.swift in Sources */,
-				F00100000000000000000005 /* NotificationService.swift in Sources */,
-				F00100000000000000000006 /* LoginItemService.swift in Sources */,
-				F00100000000000000000007 /* BatteryMonitor.swift in Sources */,
-				F00100000000000000000008 /* NeoPresetPicker.swift in Sources */,
-				F00100000000000000000009 /* SettingsView.swift in Sources */,
-				F00100000000000000000013 /* AboutView.swift in Sources */,
-				F00100000000000000000010 /* L10n.swift in Sources */,
-				F00100000000000000000012 /* AppMetadata.swift in Sources */,
-				F00100000000000000000014 /* MacHardwareInfo.swift in Sources */,
-				F00100000000000000000015 /* BatteryHistoryModels.swift in Sources */,
-				F00100000000000000000016 /* BatteryHistoryStore.swift in Sources */,
-				F00100000000000000000017 /* BatteryHistorySection.swift in Sources */,
-				F00100000000000000000018 /* GlassIntensity.swift in Sources */,
-				F00100000000000000000019 /* SettingsComponents.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXSourcesBuildPhase section */
-
 /* Begin PBXResourcesBuildPhase section */
-		F00B00000000000000000001 /* Resources */ = {
+		11B16715C9E62601A3880B09 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F00100000000000000000011 /* Assets.xcassets in Resources */,
+				22F1F28B964187FCD5D5E8B7 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXSourcesBuildPhase section */
+		149FDB37730962780E7BEAA0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				11BBEBBC2EC4C64E33313842 /* AboutView.swift in Sources */,
+				5B7038ADA62760BFBEC5DBC5 /* AppMetadata.swift in Sources */,
+				27F504FA086EB7803FCA8208 /* AppSettings.swift in Sources */,
+				93A776B9C2BDFD6023568EBC /* BatteryHistoryModels.swift in Sources */,
+				A6B21EA80180DD27E8CEE15E /* BatteryHistorySection.swift in Sources */,
+				78991D3B004AF80C2EC71C53 /* BatteryHistoryStore.swift in Sources */,
+				CD94405126930ECB9D8311F9 /* BatteryMonitor.swift in Sources */,
+				A2BACD557C65B6D1ED51E66C /* BatteryService.swift in Sources */,
+				C49F50B8E09A05C39092AA0F /* GlassIntensity.swift in Sources */,
+				436DA4ADE0712536E4E136E9 /* K_Tech_PowerGuardApp.swift in Sources */,
+				B13AD0BAF2F45B377877B1C9 /* L10n.swift in Sources */,
+				FCDACCD9E5A92A1118C01B4F /* LoginItemService.swift in Sources */,
+				B92C8F533127350762C10A2D /* MacHardwareInfo.swift in Sources */,
+				9AFD98235933469BB7306348 /* NeoPresetPicker.swift in Sources */,
+				E5B6A9A9E791F783BFE507A3 /* NeoTheme.swift in Sources */,
+				5B5162E9D37C086F4CAF89DB /* NotificationService.swift in Sources */,
+				B901A843B6E21543A57D2954 /* SettingsComponents.swift in Sources */,
+				41E3674E322E2A5D4C987CB4 /* SettingsView.swift in Sources */,
+				656BD16210FE59BC9A491B86 /* UpdateChecker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
 /* Begin XCBuildConfiguration section */
-		F00A00000000000000000001 /* Debug */ = {
+		8477AD3EC74E76442D07AF18 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.3.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
-		F00A00000000000000000002 /* Release */ = {
+		CF4688F1E9AAD7422FFA8DA8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.3.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
-		F00A00000000000000000003 /* Debug */ = {
+		D102E89212674664F17E630F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = "K-Tech PowerGuard/K-Tech PowerGuard.entitlements";
-				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 7;
-				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "K-Tech PowerGuard";
@@ -266,23 +353,18 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ktech.powerguard;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				PRODUCT_NAME = "K-Tech PowerGuard";
+				SDKROOT = macosx;
 			};
 			name = Debug;
 		};
-		F00A00000000000000000004 /* Release */ = {
+		DEE85B0487AD7546ACD800D3 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = "K-Tech PowerGuard/K-Tech PowerGuard.entitlements";
-				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 7;
-				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "K-Tech PowerGuard";
@@ -292,36 +374,34 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ktech.powerguard;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				PRODUCT_NAME = "K-Tech PowerGuard";
+				SDKROOT = macosx;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		F00700000000000000000001 /* Build configuration list for PBXProject "K-Tech PowerGuard" */ = {
+		3E2AD98EFE206E89F4B341CC /* Build configuration list for PBXNativeTarget "K-Tech PowerGuard" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F00A00000000000000000001 /* Debug */,
-				F00A00000000000000000002 /* Release */,
+				D102E89212674664F17E630F /* Debug */,
+				DEE85B0487AD7546ACD800D3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		F00700000000000000000003 /* Build configuration list for PBXNativeTarget "K-Tech PowerGuard" */ = {
+		C463A98358700E5BE6648785 /* Build configuration list for PBXProject "K-Tech PowerGuard" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F00A00000000000000000003 /* Debug */,
-				F00A00000000000000000004 /* Release */,
+				8477AD3EC74E76442D07AF18 /* Debug */,
+				CF4688F1E9AAD7422FFA8DA8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = F00900000000000000000001 /* Project object */;
+	rootObject = 8FFFFF05EE8D5B99882C23C8 /* Project object */;
 }

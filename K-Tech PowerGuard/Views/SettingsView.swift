@@ -4,6 +4,7 @@ import AppKit
 struct SettingsView: View {
     @ObservedObject var settings: AppSettings
     @ObservedObject var monitor: BatteryMonitor
+    @ObservedObject var updateChecker: UpdateChecker
     @Environment(\.openURL) private var openURL
     @State private var selectedTab: SettingsTab = .general
 
@@ -57,6 +58,9 @@ struct SettingsView: View {
             }
             SettingsCard(settings: settings) {
                 togglesContent
+            }
+            SettingsCard(settings: settings) {
+                updateCheckContent
             }
             SettingsCard(settings: settings) {
                 buyMeACoffeeContent
@@ -327,6 +331,60 @@ struct SettingsView: View {
         .onChange(of: settings.launchAtLogin) { _, newValue in
             syncLoginItem(enabled: newValue)
         }
+    }
+
+    private var updateCheckContent: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            SettingsRow(
+                icon: "arrow.down.circle",
+                title: L10n.t("update.title"),
+                subtitle: L10n.t("update.subtitle")
+            ) {
+                EmptyView()
+            }
+            SettingsRow(icon: "antenna.radiowaves.left.and.right", title: L10n.t("toggle.update_check")) {
+                Toggle("", isOn: $updateChecker.updateCheckEnabled)
+                    .labelsHidden()
+            }
+            Text(updateStatusText)
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            HStack(spacing: 8) {
+                Button {
+                    Task { await updateChecker.checkNow(notify: false) }
+                } label: {
+                    Text(L10n.t("update.check_now"))
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.bordered)
+                .disabled(updateChecker.isChecking)
+
+                if updateChecker.hasUpdate {
+                    Button {
+                        openURL(AppMetadata.releasesURL)
+                    } label: {
+                        Text(L10n.t("update.open_releases"))
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(settings.theme.accent)
+                }
+            }
+        }
+    }
+
+    private var updateStatusText: String {
+        if updateChecker.isChecking {
+            return L10n.t("update.status_checking")
+        }
+        if let version = updateChecker.availableVersion {
+            return L10n.t("update.status_available", version)
+        }
+        if updateChecker.lastCheckFailed {
+            return L10n.t("update.status_failed")
+        }
+        return L10n.t("update.status_current", AppMetadata.shortVersion)
     }
 
     private var buyMeACoffeeContent: some View {

@@ -14,6 +14,7 @@
 - **表示言語:** 日本語（初期値） / English（設定で切替）
 - **設定画面** — [Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab) へ開くボタン
 - **Mac の充電設定を開く** — システム設定のバッテリー（充電の最適化・充電上限）へ移動（v1.3.0）
+- **更新の確認** — GitHub Releases の最新版を見て、新しい版があれば通知・メニューで案内（自動インストールはしない・v1.3.1）
 - **お使いの Mac** — 設定画面にモデル名・チップを自動表示（Air / Pro / Neo / mini など）
 - **バッテリー使用状況** — 今日の駆動時間・充電時間を表示
 - **充電履歴** — セッションごとの開始時刻・所要時間・残量の変化
@@ -57,7 +58,7 @@ sudo xcodebuild -license accept
 ./scripts/build-dmg.sh
 ```
 
-→ `dist/K-Tech-PowerGuard-1.3.0.dmg` ができます。詳細は [dist/ビルド手順.txt](dist/ビルド手順.txt)
+→ `dist/K-Tech-PowerGuard-1.3.1.dmg` ができます。詳細は [dist/ビルド手順.txt](dist/ビルド手順.txt)
 
 1. DMG を開く  
 2. **K-Tech PowerGuard** を **Applications** にドラッグ  
@@ -74,7 +75,7 @@ sudo xcodebuild -license accept
 # clone したフォルダで（GitHub 上の名前はハイフン）
 cd K-Tech-PowerGuard
 ./scripts/build-dmg.sh
-# → dist/K-Tech-PowerGuard-1.3.0.dmg
+# → dist/K-Tech-PowerGuard-1.3.1.dmg
 ```
 
 Xcode 26 / macOS 14 以上を想定。`K-Tech PowerGuard.xcodeproj` を開いて Run も可能です。
